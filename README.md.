@@ -1,29 +1,61 @@
+# CSV Data Cleaning & Sales Analytics Tool
 
-# CSV Data Cleaning Tool
+A Python-based web application that cleans sales data, removes duplicate records, calculates revenue, and generates useful sales reports.
 
-A Python-based web application built using Streamlit.
+## Live Demo
+
+🚀 **[Try the Live Application](https://python-data-cleaning-automation-fsgxkxhengkkudrqbvnzta.streamlit.app/)**
 
 ## Features
+
 - Upload CSV files
 - Remove duplicate records
 - Clean unnecessary spaces
-- Remove invalid rows
+- Remove empty and invalid rows
+- Calculate total quantity sold
 - Calculate total sales revenue
 - Generate product-wise revenue charts
 - Download cleaned CSV files
-- Download sales reports
+- Download sales summary reports
 
 ## Technologies Used
+
 - Python
 - Streamlit
 - Pandas
 
-## How to Run
+## Project Structure
 
-Install dependencies:
+```text
+python-data-cleaning-automation/
+│
+├── app.py
+├── main.py
+├── sample_sales.csv
+├── requirements.txt
+└── README.md
+```
 
-pip install -r requirements.txt
+## Run Locally
 
-Run the application:
+Install the required libraries:
 
-streamlit run app.py
+```bash
+python3 -m pip install -r requirements.txt
+```
+
+Start the application:
+
+```bash
+python3 -m streamlit run app.py
+```
+
+## Developer
+
+**Sai Harthik**
+
+GitHub: [Sai-Harthik](https://github.com/Sai-Harthik)
+
+---
+
+*Built as a Python programming and data automation project.*
