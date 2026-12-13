@@ -1,0 +1,29 @@
+
+# CSV Data Cleaning Tool
+
+A Python-based web application built using Streamlit.
+
+## Features
+- Upload CSV files
+- Remove duplicate records
+- Clean unnecessary spaces
+- Remove invalid rows
+- Calculate total sales revenue
+- Generate product-wise revenue charts
+- Download cleaned CSV files
+- Download sales reports
+
+## Technologies Used
+- Python
+- Streamlit
+- Pandas
+
+## How to Run
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run the application:
+
+streamlit run app.py
